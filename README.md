@@ -25,7 +25,7 @@ A full-stack MERN Job Portal application that connects recruiters and job seeker
 - React.js
 - Redux Toolkit
 - React Router DOM
-- Axios
+
 - Tailwind CSS
 
 ### Backend
@@ -116,9 +116,7 @@ Add screenshots of:
 - Home Page
 - Login Page
 - Signup Page
-- Job Listings
-- Recruiter Dashboard
-- Candidate Dashboard
+
 
 ---
 
@@ -135,7 +133,7 @@ Add screenshots of:
 
 ## 👨‍💻 Author
 
-**Lovepreet Singh**
+**Luv**
 
 Software Engineer | MERN Stack Developer
 
